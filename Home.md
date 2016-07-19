@@ -7,7 +7,7 @@ The project contains classes for several parts or project of the [Spring](https:
 * [Batch](https://github.com/mdeinum/spring-utils/wiki/Spring-Utils---Batch)
 * Messaging
 * Multi Tenant Support
-* Properties
+* [Properties](https://github.com/mdeinum/spring-utils/wiki/Spring-Utils---Properties)
 * Security
 * Validation
 * Web
