@@ -4,7 +4,7 @@ Spring Utils is a project containing classes I collected and/or created over the
 
 The project contains classes for several parts or project of the [Spring](https://spring.io/projects) portfolio.
 
-* Batch
+* [Batch](https://github.com/mdeinum/spring-utils/wiki/Spring-Utils---Batch)
 * Messaging
 * Multi Tenant Support
 * Properties
